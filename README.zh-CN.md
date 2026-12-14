@@ -33,9 +33,9 @@ npx skills@latest add Dreamer-215/ask-better --skill ask-better --global
 
 | 客户端 | 个人安装目录 | 在新对话里试试 |
 | --- | --- | --- |
-| [Codex](https://developers.openai.com/codex/skills/) | `~/.agents/skills/ask-better/` | `$ask-better 我是不是把问题想复杂了？` |
-| [Claude Code](https://code.claude.com/docs/en/skills) | `~/.claude/skills/ask-better/` | `/ask-better 我是不是把问题想复杂了？` |
-| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/skill/skill-filesystem/README.zh.md) | `~/.dsh/skills/ask-better/` 或共享目录 `~/.agents/skills/ask-better/` | `用 ask-better 帮我检查一下这个假设。` |
+| [Codex](https://developers.openai.com/codex/skills/) | `~/.agents/skills/ask-better/` | `$ask-better 有什么问题是我本应该问，却根本没想到要问的？` |
+| [Claude Code](https://code.claude.com/docs/en/skills) | `~/.claude/skills/ask-better/` | `/ask-better 有什么问题是我本应该问，却根本没想到要问的？` |
+| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/skill/skill-filesystem/README.zh.md) | `~/.dsh/skills/ask-better/` 或共享目录 `~/.agents/skills/ask-better/` | `用 ask-better 帮我想想，有什么问题是我本应该问，却根本没想到要问的？` |
 
 DeepSeek Harness 启用文件系统技能加载组件并使用默认路径时，可以直接读取 Codex 在 `~/.agents/skills/` 下安装的副本。两个目录选一个即可。
 

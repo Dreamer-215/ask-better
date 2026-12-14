@@ -33,9 +33,9 @@ For a manual install, copy the entire [`skills/ask-better`](skills/ask-better/) 
 
 | Client | Personal installation | Try in a new chat |
 | --- | --- | --- |
-| [Codex](https://developers.openai.com/codex/skills/) | `~/.agents/skills/ask-better/` | `$ask-better Am I overthinking this?` |
-| [Claude Code](https://code.claude.com/docs/en/skills) | `~/.claude/skills/ask-better/` | `/ask-better Am I overthinking this?` |
-| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/skill/skill-filesystem/README.md) | `~/.dsh/skills/ask-better/` or the shared `~/.agents/skills/ask-better/` | `Use ask-better to check my assumptions.` |
+| [Codex](https://developers.openai.com/codex/skills/) | `~/.agents/skills/ask-better/` | `$ask-better What question should I be asking that I haven't thought to ask?` |
+| [Claude Code](https://code.claude.com/docs/en/skills) | `~/.claude/skills/ask-better/` | `/ask-better What question should I be asking that I haven't thought to ask?` |
+| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/skill/skill-filesystem/README.md) | `~/.dsh/skills/ask-better/` or the shared `~/.agents/skills/ask-better/` | `Use ask-better. What question should I be asking that I haven't thought to ask?` |
 
 With DeepSeek Harness's filesystem skill provider enabled and default paths in use, an existing Codex copy in `~/.agents/skills/` is enough. Keep just one copy there or in `~/.dsh/skills/`.
 
