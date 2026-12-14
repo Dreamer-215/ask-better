@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ask Better · 问到点上"
+  short_description: "Find a missed assumption and a useful next step."
+  default_prompt: "Use $ask-better to help me see what I might be missing and suggest one thing I can try."

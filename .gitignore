@@ -1,0 +1,18 @@
+# Private agent state and local environment
+.ask-better/
+.codex/
+.agents/
+.claude/
+profile.json
+profile.lock
+.profile-*
+.env
+.env.*
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.zip
+.DS_Store
+Thumbs.db
+skills-lock.json
